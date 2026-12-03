@@ -1,9 +1,9 @@
 # Brief del proyecto
 
 ## Estado
-Pendiente: no se aportó idea, problema ni necesidad de producto en la conversación. Este paquete metodológico no inventa un proyecto.
+Pendiente: no se aportó idea, problema ni necesidad de producto en la conversación revisada para A00. Este paquete metodológico no inventa un proyecto.
 
-- **NEC:** pendiente de crear durante A00.
+- **NEC:** no definido; se creará cuando exista una necesidad concreta.
 - **Problema y usuarios:** pendiente.
 - **Resultado esperado:** pendiente.
 - **Alcance conocido / exclusiones:** pendiente.
@@ -14,7 +14,9 @@ Pendiente: no se aportó idea, problema ni necesidad de producto en la conversac
 
 | Tipo | Contenido | Fuente/fecha | Estado |
 |---|---|---|---|
-| Confirmado | No hay idea de producto en la información proporcionada | Mensaje inicial | Confirmado |
+| Confirmado | No hay idea de producto, problema ni necesidad en la información disponible para este descubrimiento | Conversación revisada el 2026-12-03 | Confirmado |
 | Supuesto propuesto | Ninguno | — | — |
 | Decisión aplazable | Pendiente de descubrimiento | — | — |
-| Pregunta inmediata | ¿Qué problema o necesidad quieres resolver? | Pendiente de responder | Abierta |
+| Pregunta inmediata | ¿Qué problema o necesidad de producto quieres resolver? | Solicitante, pendiente de responder | Abierta; bloquea la definición del brief |
+
+A00 no descubre ni aprueba un producto mientras la necesidad siga sin aportar. No iniciar A01 hasta que el solicitante responda y acepte el brief.
